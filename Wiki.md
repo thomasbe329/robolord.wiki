@@ -3,7 +3,8 @@ Höfundar: Thomas Ari Bech og Sigurður Galdur Loftsson
 
 ## Hvað verkefnið gerir
 Þetta eru tvö vélmenni sem ferðast um eins og blind skordýr.
-Eitt vélmenni keyrir kóða sem segir til um hvert það fer og sendir svo skipanir í hitt vélmennið sem gerir eins.
+Vélmenni 1 keyrir kóða sem segir til um hvert það fer og sendir svo skipanir á vélmenni 2 þannig að það hreyfist alveg eins og vélmenni eitt.
+Myndband að vélmennonum að verki: 
 
 ## Flæðirit
 ![](https://github.com/thomasbe329/robolord/blob/master/robolords%20flowchart.png)
