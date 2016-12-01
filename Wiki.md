@@ -1,5 +1,6 @@
 # Robolord wiki!
 Höfundar: Thomas Ari Bech og Sigurður Galdur Loftsson
+Verkaskipting: Thomas var mest að vinna við kóða og Sigurður var mest að vinna við að setja saman vélmennin.
 
 ## Dagbækur
 [Dagbók Thomasar](https://raw.githubusercontent.com/thomasbe329/robolord/master/diary.log)
