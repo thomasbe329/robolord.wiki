@@ -1,5 +1,7 @@
 # Robolord wiki!
 Höfundar: Thomas Ari Bech og Sigurður Galdur Loftsson
+[Dagbók Thomasar](https://raw.githubusercontent.com/thomasbe329/robolord/blob/master/diary.log)
+[Dagbók Sigurðs](https://raw.githubusercontent.com/Galdur/robolord/master/Diary.log)
 
 ## Hvað verkefnið gerir
 Þetta eru tvö vélmenni sem ferðast um eins og blind skordýr.
