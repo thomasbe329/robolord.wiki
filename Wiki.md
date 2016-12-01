@@ -3,6 +3,7 @@ Höfundar: Thomas Ari Bech og Sigurður Galdur Loftsson
 
 ## Dagbækur
 [Dagbók Thomasar](https://raw.githubusercontent.com/thomasbe329/robolord/master/diary.log)
+
 [Dagbók Sigurðs](https://raw.githubusercontent.com/Galdur/robolord/master/Diary.log)
 
 ## Hvað verkefnið gerir
